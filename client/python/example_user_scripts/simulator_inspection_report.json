@@ -1,0 +1,291 @@
+{
+  "timestamp": "2026-05-01T17:54:03.994206",
+  "scene_config": "scene_basic_drone.jsonc",
+  "client": {
+    "methods": [
+      {
+        "name": "check_for_exception",
+        "async": false
+      },
+      {
+        "name": "connect",
+        "async": false
+      },
+      {
+        "name": "disconnect",
+        "async": false
+      },
+      {
+        "name": "get_build_commit_hash",
+        "async": false
+      },
+      {
+        "name": "get_subscriptions_summary",
+        "async": false
+      },
+      {
+        "name": "get_task_name",
+        "async": false
+      },
+      {
+        "name": "get_topic_info",
+        "async": false
+      },
+      {
+        "name": "on_topic_info",
+        "async": false
+      },
+      {
+        "name": "postprocess_response",
+        "async": false
+      },
+      {
+        "name": "postprocess_response_async_with_callback",
+        "async": true
+      },
+      {
+        "name": "preprocess_request",
+        "async": false
+      },
+      {
+        "name": "publish",
+        "async": false
+      },
+      {
+        "name": "request",
+        "async": false
+      },
+      {
+        "name": "request_async",
+        "async": true
+      },
+      {
+        "name": "request_id_generator",
+        "async": false
+      },
+      {
+        "name": "set_authorization_token",
+        "async": false
+      },
+      {
+        "name": "set_interactive_feature",
+        "async": false
+      },
+      {
+        "name": "set_task_name",
+        "async": false
+      },
+      {
+        "name": "subscribe",
+        "async": false
+      },
+      {
+        "name": "try_send",
+        "async": false
+      },
+      {
+        "name": "unsubscribe",
+        "async": false
+      },
+      {
+        "name": "unsubscribe_all",
+        "async": false
+      },
+      {
+        "name": "update_subscription_options",
+        "async": false
+      }
+    ],
+    "properties": [
+      "address",
+      "lock",
+      "port_services",
+      "port_topics",
+      "recv_topic_thread",
+      "request_id",
+      "serialization_type",
+      "socket_services",
+      "socket_topics",
+      "state",
+      "subs",
+      "topic_info_updated",
+      "topics"
+    ],
+    "pub_sub": {
+      "topics": [
+        "/$topics",
+        "/Sim/SceneBasicDrone/robots/Drone1/actual_pose",
+        "/Sim/SceneBasicDrone/robots/Drone1/collision_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/desired_pose",
+        "/Sim/SceneBasicDrone/robots/Drone1/rotor_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/Barometer/barometer",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/Chase/post_process_onnx_image",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/Chase/scene_camera",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/Chase/scene_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/DownCamera/depth_camera",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/DownCamera/depth_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/DownCamera/post_process_onnx_image",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/DownCamera/scene_camera",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/DownCamera/scene_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/FrontCamera/depth_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/FrontCamera/depth_planar_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/FrontCamera/depth_vis_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/FrontCamera/post_process_onnx_image",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/FrontCamera/scene_camera_info",
+        "/Sim/SceneBasicDrone/robots/Drone1/sensors/FrontCamera/segmentation_camera_info"
+      ],
+      "topic_count": 25
+    }
+  },
+  "drone": {
+    "sensors": {
+      "Chase": {
+        "streams": [
+          "scene_camera",
+          "scene_camera_info"
+        ],
+        "stream_count": 2
+      },
+      "DownCamera": {
+        "streams": [
+          "scene_camera",
+          "scene_camera_info",
+          "depth_camera",
+          "depth_camera_info"
+        ],
+        "stream_count": 4
+      },
+      "IMU1": {
+        "streams": [
+          "imu_kinematics"
+        ],
+        "stream_count": 1
+      },
+      "GPS": {
+        "streams": [
+          "gps"
+        ],
+        "stream_count": 1
+      },
+      "Barometer": {
+        "streams": [
+          "barometer"
+        ],
+        "stream_count": 1
+      },
+      "Magnetometer": {
+        "streams": [
+          "magnetometer"
+        ],
+        "stream_count": 1
+      }
+    },
+    "commands": [
+      {
+        "name": "go_home_async",
+        "async": true
+      },
+      {
+        "name": "hover_async",
+        "async": true
+      },
+      {
+        "name": "land_async",
+        "async": true
+      },
+      {
+        "name": "move_by_heading_async",
+        "async": true
+      },
+      {
+        "name": "move_by_velocity_async",
+        "async": true
+      },
+      {
+        "name": "move_by_velocity_body_frame_async",
+        "async": true
+      },
+      {
+        "name": "move_by_velocity_body_frame_z_async",
+        "async": true
+      },
+      {
+        "name": "move_by_velocity_z_async",
+        "async": true
+      },
+      {
+        "name": "move_on_geo_path_async",
+        "async": true
+      },
+      {
+        "name": "move_on_path_async",
+        "async": true
+      },
+      {
+        "name": "move_to_geo_position_async",
+        "async": true
+      },
+      {
+        "name": "move_to_position_async",
+        "async": true
+      },
+      {
+        "name": "request_control_async",
+        "async": true
+      },
+      {
+        "name": "rotate_by_yaw_rate_async",
+        "async": true
+      },
+      {
+        "name": "rotate_to_yaw_async",
+        "async": true
+      },
+      {
+        "name": "set_mission_mode_async",
+        "async": true
+      },
+      {
+        "name": "set_vtol_mode_async",
+        "async": true
+      },
+      {
+        "name": "takeoff_async",
+        "async": true
+      }
+    ],
+    "state_available": false
+  },
+  "data_formats": {
+    "rgb_image": {
+      "type": "bytes",
+      "dtype": "uint8",
+      "shape": "(height, width, 3)",
+      "color_order": "RGB",
+      "conversion": "np.frombuffer(..., dtype=np.uint8).reshape(h, w, 3)"
+    },
+    "depth_planar": {
+      "type": "bytes",
+      "dtype": "float32",
+      "shape": "(height, width)",
+      "units": "meters",
+      "conversion": "np.frombuffer(..., dtype=np.float32).reshape(h, w)",
+      "note": "Значения в метрах, 0 = невалидно"
+    },
+    "depth_perspective": {
+      "type": "bytes",
+      "dtype": "float32",
+      "shape": "(height, width)",
+      "units": "meters",
+      "note": "Перспективная проекция глубины"
+    }
+  },
+  "recommendations": [
+    "⚠️  FrontCamera не найдена — проверить конфиг дрона",
+    "✅ DownCamera доступна — использовать для Сценария Д (посадка)",
+    "💡 Команды движения: move_by_velocity_async(v_north, v_east, v_down, duration)",
+    "💡 Все async команды возвращают Task — использовать await для синхронизации",
+    "⚡ Целевая частота цикла: ≥10 Гц для Сценария А (раздел 3.4.1)",
+    "⚡ Разрешение камеры: 640×480 @ 30 FPS (раздел 3.1.1)"
+  ]
+}

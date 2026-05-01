@@ -1,0 +1,628 @@
+{
+  "timestamp": "2026-04-30T06:31:01.466332",
+  "version": "v6",
+  "scene": "scene_basic_drone_a.jsonc",
+  "v6_fixes": [
+    "relative contrast: obstacle=delta>0.08 (not absolute percentile)",
+    "variance guard: uniform scene suppressed",
+    "absolute intensity floor",
+    "height limit (no infinite ascent)",
+    "false_pos_rejected counter"
+  ],
+  "params": {
+    "da_delta_threshold": 0.08,
+    "da_abs_min_intensity": 0.28,
+    "da_min_variance": 0.001,
+    "da_edge_min_for_trigger": 0.08,
+    "max_z_ned": -50.0,
+    "avoidance_speed_ms": 2.5,
+    "avoidance_duration_s": 2.5,
+    "expected_displacement_m": 6.25,
+    "cooldown_sec": 3.5
+  },
+  "results": {
+    "total_cycles": 158,
+    "total_avoidances": 17,
+    "false_pos_rejected": 21,
+    "approach_early": 5,
+    "yolo_close": 0,
+    "position_telemetry": {
+      "total": 17,
+      "verdicts": {
+        "EFFECTIVE": 6,
+        "NEUTRAL": 11
+      },
+      "dist_xy_avg": 5.267,
+      "dist_xy_max": 5.629
+    },
+    "maneuver_details": [
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": -0.831,
+          "y": 7.832,
+          "z": -9.955,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519746.9821396
+        },
+        "pos_after": {
+          "x": -4.191,
+          "y": 3.83,
+          "z": -10.296,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519750.2658644
+        },
+        "delta": {
+          "dx": -3.36,
+          "dy": -4.002,
+          "dz": -0.341,
+          "dist_xy": 5.225
+        },
+        "intensity_before": 0.317,
+        "delta_before": 0.0935,
+        "intensity_after": 0.331,
+        "was_approaching": false,
+        "approach_rate": 0.0,
+        "t_start": 1777519746.9821396,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519750.2658644,
+        "duration_sec": 3.28
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -2.159,
+          "y": 4.389,
+          "z": -10.26,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519753.8826962
+        },
+        "pos_after": {
+          "x": 1.819,
+          "y": 8.093,
+          "z": -10.451,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519757.0433793
+        },
+        "delta": {
+          "dx": 3.978,
+          "dy": 3.704,
+          "dz": -0.191,
+          "dist_xy": 5.435
+        },
+        "intensity_before": 0.337,
+        "delta_before": 0.1273,
+        "intensity_after": 0.279,
+        "was_approaching": false,
+        "approach_rate": -0.0136,
+        "t_start": 1777519753.8826962,
+        "verdict": "EFFECTIVE",
+        "t_end": 1777519757.0433793,
+        "duration_sec": 3.16
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": 3.68,
+          "y": 7.732,
+          "z": -10.512,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519760.9079163
+        },
+        "pos_after": {
+          "x": 0.62,
+          "y": 3.701,
+          "z": -10.86,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519764.073169
+        },
+        "delta": {
+          "dx": -3.06,
+          "dy": -4.031,
+          "dz": -0.348,
+          "dist_xy": 5.061
+        },
+        "intensity_before": 0.331,
+        "delta_before": 0.1216,
+        "intensity_after": 0.293,
+        "was_approaching": false,
+        "approach_rate": -0.0035,
+        "t_start": 1777519760.9079163,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519764.073169,
+        "duration_sec": 3.17
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": 1.279,
+          "y": 2.549,
+          "z": -10.952,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519767.7966154
+        },
+        "pos_after": {
+          "x": -2.332,
+          "y": -0.985,
+          "z": -11.304,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519771.033578
+        },
+        "delta": {
+          "dx": -3.611,
+          "dy": -3.534,
+          "dz": -0.352,
+          "dist_xy": 5.053
+        },
+        "intensity_before": 0.316,
+        "delta_before": 0.0932,
+        "intensity_after": 0.32,
+        "was_approaching": false,
+        "approach_rate": -0.0075,
+        "t_start": 1777519767.7966154,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519771.033578,
+        "duration_sec": 3.24
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -0.585,
+          "y": -0.179,
+          "z": -11.217,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519774.6196969
+        },
+        "pos_after": {
+          "x": 2.734,
+          "y": 4.368,
+          "z": -11.425,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519777.7889256
+        },
+        "delta": {
+          "dx": 3.319,
+          "dy": 4.547,
+          "dz": -0.208,
+          "dist_xy": 5.629
+        },
+        "intensity_before": 0.306,
+        "delta_before": 0.0946,
+        "intensity_after": 0.289,
+        "was_approaching": false,
+        "approach_rate": -0.0231,
+        "t_start": 1777519774.6196969,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519777.7889256,
+        "duration_sec": 3.17
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": 3.295,
+          "y": 4.175,
+          "z": -11.393,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519781.9926054
+        },
+        "pos_after": {
+          "x": 0.248,
+          "y": 0.153,
+          "z": -11.733,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519785.1276765
+        },
+        "delta": {
+          "dx": -3.047,
+          "dy": -4.022,
+          "dz": -0.34,
+          "dist_xy": 5.046
+        },
+        "intensity_before": 0.35,
+        "delta_before": 0.1438,
+        "intensity_after": 0.31,
+        "was_approaching": false,
+        "approach_rate": 0.0053,
+        "t_start": 1777519781.9926054,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519785.1276765,
+        "duration_sec": 3.14
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": 0.419,
+          "y": -0.29,
+          "z": -11.835,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519788.9115999
+        },
+        "pos_after": {
+          "x": -3.294,
+          "y": -3.678,
+          "z": -12.207,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519792.0982943
+        },
+        "delta": {
+          "dx": -3.713,
+          "dy": -3.388,
+          "dz": -0.372,
+          "dist_xy": 5.026
+        },
+        "intensity_before": 0.336,
+        "delta_before": 0.1221,
+        "intensity_after": 0.301,
+        "was_approaching": false,
+        "approach_rate": 0.005,
+        "t_start": 1777519788.9115999,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519792.0982943,
+        "duration_sec": 3.19
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -1.607,
+          "y": -2.757,
+          "z": -12.12,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519795.7832258
+        },
+        "pos_after": {
+          "x": 1.542,
+          "y": 1.787,
+          "z": -12.347,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519798.9457927
+        },
+        "delta": {
+          "dx": 3.149,
+          "dy": 4.544,
+          "dz": -0.227,
+          "dist_xy": 5.528
+        },
+        "intensity_before": 0.298,
+        "delta_before": 0.0965,
+        "intensity_after": 0.32,
+        "was_approaching": false,
+        "approach_rate": -0.0283,
+        "t_start": 1777519795.7832258,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519798.9457927,
+        "duration_sec": 3.16
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": 0.521,
+          "y": 1.511,
+          "z": -12.319,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519802.703635
+        },
+        "pos_after": {
+          "x": -2.587,
+          "y": -2.209,
+          "z": -12.7,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519805.9330094
+        },
+        "delta": {
+          "dx": -3.108,
+          "dy": -3.72,
+          "dz": -0.381,
+          "dist_xy": 4.847
+        },
+        "intensity_before": 0.309,
+        "delta_before": 0.091,
+        "intensity_after": 0.322,
+        "was_approaching": false,
+        "approach_rate": 0.0067,
+        "t_start": 1777519802.703635,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519805.9330094,
+        "duration_sec": 3.23
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": -2.38,
+          "y": -2.57,
+          "z": -12.778,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519809.4885695
+        },
+        "pos_after": {
+          "x": -6.065,
+          "y": -6.042,
+          "z": -13.132,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519812.6218379
+        },
+        "delta": {
+          "dx": -3.685,
+          "dy": -3.472,
+          "dz": -0.354,
+          "dist_xy": 5.063
+        },
+        "intensity_before": 0.326,
+        "delta_before": 0.1131,
+        "intensity_after": 0.314,
+        "was_approaching": false,
+        "approach_rate": -0.0081,
+        "t_start": 1777519809.4885695,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519812.6218379,
+        "duration_sec": 3.13
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -4.18,
+          "y": -5.532,
+          "z": -13.112,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519816.1671214
+        },
+        "pos_after": {
+          "x": -0.305,
+          "y": -1.668,
+          "z": -13.31,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519819.3287752
+        },
+        "delta": {
+          "dx": 3.875,
+          "dy": 3.864,
+          "dz": -0.198,
+          "dist_xy": 5.472
+        },
+        "intensity_before": 0.409,
+        "delta_before": 0.2415,
+        "intensity_after": 0.334,
+        "was_approaching": false,
+        "approach_rate": 0.0063,
+        "t_start": 1777519816.1671214,
+        "verdict": "EFFECTIVE",
+        "t_end": 1777519819.3287752,
+        "duration_sec": 3.16
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": -1.488,
+          "y": -2.018,
+          "z": -13.296,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519822.8423097
+        },
+        "pos_after": {
+          "x": -4.659,
+          "y": -5.955,
+          "z": -13.612,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519826.0278943
+        },
+        "delta": {
+          "dx": -3.171,
+          "dy": -3.937,
+          "dz": -0.316,
+          "dist_xy": 5.055
+        },
+        "intensity_before": 0.317,
+        "delta_before": 0.1001,
+        "intensity_after": 0.316,
+        "was_approaching": false,
+        "approach_rate": 0.0209,
+        "t_start": 1777519822.8423097,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519826.0278943,
+        "duration_sec": 3.19
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -3.736,
+          "y": -7.222,
+          "z": -13.691,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519830.0258358
+        },
+        "pos_after": {
+          "x": 0.049,
+          "y": -3.684,
+          "z": -13.979,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519833.1587455
+        },
+        "delta": {
+          "dx": 3.785,
+          "dy": 3.538,
+          "dz": -0.288,
+          "dist_xy": 5.181
+        },
+        "intensity_before": 0.409,
+        "delta_before": 0.2427,
+        "intensity_after": 0.337,
+        "was_approaching": false,
+        "approach_rate": 0.0017,
+        "t_start": 1777519830.0258358,
+        "verdict": "EFFECTIVE",
+        "t_end": 1777519833.1587455,
+        "duration_sec": 3.13
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": -1.589,
+          "y": -4.54,
+          "z": -13.905,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519836.8645732
+        },
+        "pos_after": {
+          "x": -4.733,
+          "y": -9.102,
+          "z": -14.128,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519840.049939
+        },
+        "delta": {
+          "dx": -3.144,
+          "dy": -4.562,
+          "dz": -0.223,
+          "dist_xy": 5.54
+        },
+        "intensity_before": 0.4,
+        "delta_before": 0.2194,
+        "intensity_after": 0.323,
+        "was_approaching": true,
+        "approach_rate": 0.0316,
+        "t_start": 1777519836.8645732,
+        "verdict": "EFFECTIVE",
+        "t_end": 1777519840.0509365,
+        "duration_sec": 3.19
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -2.711,
+          "y": -8.814,
+          "z": -14.078,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519843.7860332
+        },
+        "pos_after": {
+          "x": 1.1,
+          "y": -4.995,
+          "z": -14.302,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519846.9451938
+        },
+        "delta": {
+          "dx": 3.811,
+          "dy": 3.819,
+          "dz": -0.224,
+          "dist_xy": 5.395
+        },
+        "intensity_before": 0.412,
+        "delta_before": 0.2487,
+        "intensity_after": 0.343,
+        "was_approaching": false,
+        "approach_rate": 0.0299,
+        "t_start": 1777519843.7860332,
+        "verdict": "EFFECTIVE",
+        "t_end": 1777519846.9451938,
+        "duration_sec": 3.16
+      },
+      {
+        "direction": "left",
+        "pos_before": {
+          "x": -0.578,
+          "y": -5.92,
+          "z": -14.218,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519850.6607337
+        },
+        "pos_after": {
+          "x": -3.707,
+          "y": -10.443,
+          "z": -14.445,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519853.8049622
+        },
+        "delta": {
+          "dx": -3.129,
+          "dy": -4.523,
+          "dz": -0.227,
+          "dist_xy": 5.5
+        },
+        "intensity_before": 0.351,
+        "delta_before": 0.1537,
+        "intensity_after": 0.327,
+        "was_approaching": false,
+        "approach_rate": 0.0155,
+        "t_start": 1777519850.6607337,
+        "verdict": "NEUTRAL",
+        "t_end": 1777519853.8049622,
+        "duration_sec": 3.14
+      },
+      {
+        "direction": "right",
+        "pos_before": {
+          "x": -1.748,
+          "y": -9.824,
+          "z": -14.423,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519857.7714796
+        },
+        "pos_after": {
+          "x": 2.102,
+          "y": -5.931,
+          "z": -14.656,
+          "vx": 0.0,
+          "vy": 0.0,
+          "t": 1777519860.975244
+        },
+        "delta": {
+          "dx": 3.85,
+          "dy": 3.893,
+          "dz": -0.233,
+          "dist_xy": 5.475
+        },
+        "intensity_before": 0.419,
+        "delta_before": 0.2611,
+        "intensity_after": 0.346,
+        "was_approaching": false,
+        "approach_rate": 0.0036,
+        "t_start": 1777519857.7714796,
+        "verdict": "EFFECTIVE",
+        "t_end": 1777519860.975244,
+        "duration_sec": 3.2
+      }
+    ],
+    "spearman": {
+      "mean": 0.9256216973330119,
+      "std": 0.03623806097997497,
+      "n": 158
+    },
+    "da_performance": {
+      "avg_ms": 163.8137817131688,
+      "max_ms": 671.1092999903485
+    }
+  }
+}

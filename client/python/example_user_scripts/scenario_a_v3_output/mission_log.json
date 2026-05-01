@@ -1,0 +1,492 @@
+{
+  "timestamp": "2026-04-27T12:21:15.535234",
+  "version": "v3",
+  "scene": "scene_basic_drone_a.jsonc",
+  "fix_notes": [
+    "ROI-relative percentile (not full frame)",
+    "Edge detection (Sobel) as secondary criterion",
+    "da_depth scope fix in _avoid()",
+    "OpenCV-safe ASCII arrows instead of Unicode"
+  ],
+  "models": {
+    "depth_anything": "D:\\Windows\\ProjectAirSim\\Depth-Anything-V2\\checkpoints\\depth_anything_v2_vits.pth",
+    "yolo": "D:/Windows/last.pt",
+    "yolo_classes": [
+      "pedestrian",
+      "people",
+      "bicycle",
+      "car",
+      "van",
+      "truck",
+      "tricycle",
+      "awning-tricycle",
+      "bus",
+      "motor"
+    ]
+  },
+  "params": {
+    "da_roi": {
+      "y_top": 0.12,
+      "y_bottom": 0.55,
+      "x_left": 0.1,
+      "x_right": 0.9
+    },
+    "da_near_percentile": 75,
+    "da_obstacle_frac": 0.25,
+    "da_edge_thresh": 0.08,
+    "da_edge_obstacle_frac": 0.05,
+    "da_require_both": false,
+    "forward_speed_ms": 2.0,
+    "avoidance_speed_ms": 1.5,
+    "cooldown_sec": 2.5
+  },
+  "results": {
+    "total_cycles": 220,
+    "total_avoidances": 33,
+    "yolo_close_count": 0,
+    "spearman": {
+      "mean": 0.9325485791631296,
+      "std": 0.03967042770045656,
+      "min": 0.7039447965172451,
+      "max": 0.986602176342219,
+      "n": 220,
+      "low_quality_n": 0,
+      "note": "GT depth monitoring only, not used for control"
+    },
+    "da_performance": {
+      "avg_ms": 257.0930368177704,
+      "max_ms": 1029.5101999945473
+    }
+  },
+  "avoidance_events": [
+    {
+      "t": 1777281558.9134688,
+      "dir": "left",
+      "intensity": 0.326,
+      "edge": 0.037,
+      "scores": {
+        "far_left": 0.005,
+        "left": 0.265,
+        "center": 0.326,
+        "right": 0.176,
+        "far_right": 0.416
+      }
+    },
+    {
+      "t": 1777281562.8999085,
+      "dir": "left",
+      "intensity": 0.384,
+      "edge": 0.032,
+      "scores": {
+        "far_left": 0.041,
+        "left": 0.394,
+        "center": 0.384,
+        "right": 0.065,
+        "far_right": 0.259
+      }
+    },
+    {
+      "t": 1777281567.1261733,
+      "dir": "left",
+      "intensity": 0.397,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.022,
+        "left": 0.418,
+        "center": 0.397,
+        "right": 0.071,
+        "far_right": 0.226
+      }
+    },
+    {
+      "t": 1777281570.0085864,
+      "dir": "left",
+      "intensity": 0.253,
+      "edge": 0.028,
+      "scores": {
+        "far_left": 0.0,
+        "left": 0.245,
+        "center": 0.253,
+        "right": 0.149,
+        "far_right": 0.324
+      }
+    },
+    {
+      "t": 1777281573.0811179,
+      "dir": "left",
+      "intensity": 0.304,
+      "edge": 0.03,
+      "scores": {
+        "far_left": 0.0,
+        "left": 0.314,
+        "center": 0.304,
+        "right": 0.165,
+        "far_right": 0.446
+      }
+    },
+    {
+      "t": 1777281575.781696,
+      "dir": "right",
+      "intensity": 0.381,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.163,
+        "left": 0.373,
+        "center": 0.381,
+        "right": 0.109,
+        "far_right": 0.158
+      }
+    },
+    {
+      "t": 1777281578.73703,
+      "dir": "left",
+      "intensity": 0.365,
+      "edge": 0.032,
+      "scores": {
+        "far_left": 0.0,
+        "left": 0.275,
+        "center": 0.365,
+        "right": 0.177,
+        "far_right": 0.379
+      }
+    },
+    {
+      "t": 1777281581.3871179,
+      "dir": "right",
+      "intensity": 0.388,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.138,
+        "left": 0.367,
+        "center": 0.388,
+        "right": 0.112,
+        "far_right": 0.173
+      }
+    },
+    {
+      "t": 1777281584.8115063,
+      "dir": "left",
+      "intensity": 0.362,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.0,
+        "left": 0.264,
+        "center": 0.362,
+        "right": 0.193,
+        "far_right": 0.371
+      }
+    },
+    {
+      "t": 1777281588.273191,
+      "dir": "right",
+      "intensity": 0.377,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.13,
+        "left": 0.352,
+        "center": 0.377,
+        "right": 0.126,
+        "far_right": 0.193
+      }
+    },
+    {
+      "t": 1777281590.980396,
+      "dir": "left",
+      "intensity": 0.348,
+      "edge": 0.033,
+      "scores": {
+        "far_left": 0.0,
+        "left": 0.251,
+        "center": 0.348,
+        "right": 0.202,
+        "far_right": 0.391
+      }
+    },
+    {
+      "t": 1777281593.7021585,
+      "dir": "right",
+      "intensity": 0.366,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.179,
+        "left": 0.371,
+        "center": 0.366,
+        "right": 0.109,
+        "far_right": 0.155
+      }
+    },
+    {
+      "t": 1777281596.4677918,
+      "dir": "left",
+      "intensity": 0.351,
+      "edge": 0.034,
+      "scores": {
+        "far_left": 0.001,
+        "left": 0.259,
+        "center": 0.351,
+        "right": 0.211,
+        "far_right": 0.357
+      }
+    },
+    {
+      "t": 1777281599.097804,
+      "dir": "right",
+      "intensity": 0.355,
+      "edge": 0.031,
+      "scores": {
+        "far_left": 0.197,
+        "left": 0.371,
+        "center": 0.355,
+        "right": 0.11,
+        "far_right": 0.15
+      }
+    },
+    {
+      "t": 1777281601.808412,
+      "dir": "right",
+      "intensity": 0.338,
+      "edge": 0.032,
+      "scores": {
+        "far_left": 0.222,
+        "left": 0.377,
+        "center": 0.338,
+        "right": 0.087,
+        "far_right": 0.108
+      }
+    },
+    {
+      "t": 1777281604.6259477,
+      "dir": "right",
+      "intensity": 0.325,
+      "edge": 0.03,
+      "scores": {
+        "far_left": 0.199,
+        "left": 0.4,
+        "center": 0.325,
+        "right": 0.1,
+        "far_right": 0.155
+      }
+    },
+    {
+      "t": 1777281607.3951511,
+      "dir": "right",
+      "intensity": 0.291,
+      "edge": 0.029,
+      "scores": {
+        "far_left": 0.263,
+        "left": 0.435,
+        "center": 0.291,
+        "right": 0.05,
+        "far_right": 0.087
+      }
+    },
+    {
+      "t": 1777281610.97063,
+      "dir": "right",
+      "intensity": 0.274,
+      "edge": 0.035,
+      "scores": {
+        "far_left": 0.084,
+        "left": 0.477,
+        "center": 0.274,
+        "right": 0.072,
+        "far_right": 0.299
+      }
+    },
+    {
+      "t": 1777281615.0167115,
+      "dir": "right",
+      "intensity": 0.293,
+      "edge": 0.035,
+      "scores": {
+        "far_left": 0.194,
+        "left": 0.572,
+        "center": 0.293,
+        "right": 0.005,
+        "far_right": 0.131
+      }
+    },
+    {
+      "t": 1777281618.9599252,
+      "dir": "right",
+      "intensity": 0.262,
+      "edge": 0.029,
+      "scores": {
+        "far_left": 0.228,
+        "left": 0.436,
+        "center": 0.262,
+        "right": 0.126,
+        "far_right": 0.213
+      }
+    },
+    {
+      "t": 1777281638.577557,
+      "dir": "right",
+      "intensity": 0.286,
+      "edge": 0.029,
+      "scores": {
+        "far_left": 0.066,
+        "left": 0.067,
+        "center": 0.286,
+        "right": 0.201,
+        "far_right": 0.057
+      }
+    },
+    {
+      "t": 1777281642.153667,
+      "dir": "right",
+      "intensity": 0.373,
+      "edge": 0.032,
+      "scores": {
+        "far_left": 0.244,
+        "left": 0.227,
+        "center": 0.373,
+        "right": 0.278,
+        "far_right": 0.06
+      }
+    },
+    {
+      "t": 1777281645.727951,
+      "dir": "right",
+      "intensity": 0.469,
+      "edge": 0.024,
+      "scores": {
+        "far_left": 0.101,
+        "left": 0.087,
+        "center": 0.469,
+        "right": 0.358,
+        "far_right": 0.066
+      }
+    },
+    {
+      "t": 1777281648.8972094,
+      "dir": "right",
+      "intensity": 0.263,
+      "edge": 0.018,
+      "scores": {
+        "far_left": 0.02,
+        "left": 0.008,
+        "center": 0.263,
+        "right": 0.207,
+        "far_right": 0.0
+      }
+    },
+    {
+      "t": 1777281651.6189716,
+      "dir": "right",
+      "intensity": 0.36,
+      "edge": 0.016,
+      "scores": {
+        "far_left": 0.225,
+        "left": 0.168,
+        "center": 0.36,
+        "right": 0.219,
+        "far_right": 0.0
+      }
+    },
+    {
+      "t": 1777281654.351677,
+      "dir": "right",
+      "intensity": 0.37,
+      "edge": 0.021,
+      "scores": {
+        "far_left": 0.253,
+        "left": 0.189,
+        "center": 0.37,
+        "right": 0.189,
+        "far_right": 0.0
+      }
+    },
+    {
+      "t": 1777281657.3709815,
+      "dir": "right",
+      "intensity": 0.367,
+      "edge": 0.02,
+      "scores": {
+        "far_left": 0.252,
+        "left": 0.196,
+        "center": 0.367,
+        "right": 0.155,
+        "far_right": 0.0
+      }
+    },
+    {
+      "t": 1777281660.1719663,
+      "dir": "right",
+      "intensity": 0.366,
+      "edge": 0.021,
+      "scores": {
+        "far_left": 0.25,
+        "left": 0.216,
+        "center": 0.366,
+        "right": 0.127,
+        "far_right": 0.0
+      }
+    },
+    {
+      "t": 1777281662.9385216,
+      "dir": "right",
+      "intensity": 0.372,
+      "edge": 0.019,
+      "scores": {
+        "far_left": 0.232,
+        "left": 0.232,
+        "center": 0.372,
+        "right": 0.118,
+        "far_right": 0.009
+      }
+    },
+    {
+      "t": 1777281665.90151,
+      "dir": "right",
+      "intensity": 0.364,
+      "edge": 0.018,
+      "scores": {
+        "far_left": 0.239,
+        "left": 0.256,
+        "center": 0.364,
+        "right": 0.082,
+        "far_right": 0.052
+      }
+    },
+    {
+      "t": 1777281668.8426218,
+      "dir": "right",
+      "intensity": 0.341,
+      "edge": 0.018,
+      "scores": {
+        "far_left": 0.253,
+        "left": 0.28,
+        "center": 0.341,
+        "right": 0.034,
+        "far_right": 0.081
+      }
+    },
+    {
+      "t": 1777281671.5499234,
+      "dir": "right",
+      "intensity": 0.348,
+      "edge": 0.018,
+      "scores": {
+        "far_left": 0.24,
+        "left": 0.302,
+        "center": 0.348,
+        "right": 0.042,
+        "far_right": 0.147
+      }
+    },
+    {
+      "t": 1777281674.1591408,
+      "dir": "left",
+      "intensity": 0.34,
+      "edge": 0.02,
+      "scores": {
+        "far_left": 0.041,
+        "left": 0.228,
+        "center": 0.34,
+        "right": 0.154,
+        "far_right": 0.38
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-04-29T12:17:43.035694",
+  "version": "v5",
+  "scene": "scene_basic_drone_a.jsonc",
+  "v5_fixes": [
+    "double-await for all move commands",
+    "thr floor = 0.001 (no more thr=0.00)",
+    "approach_rate detection",
+    "cleanup indent fix"
+  ],
+  "models": {
+    "depth_anything": "D:\\Windows\\ProjectAirSim\\Depth-Anything-V2\\checkpoints\\depth_anything_v2_vits.pth",
+    "yolo": "D:/Windows/last.onnx",
+    "deepsort": "active"
+  },
+  "params": {
+    "da_roi": {
+      "y_top": 0.12,
+      "y_bottom": 0.55,
+      "x_left": 0.1,
+      "x_right": 0.9
+    },
+    "da_near_percentile": 75,
+    "da_obstacle_frac": 0.25,
+    "da_min_threshold": 0.001,
+    "da_approach_window": 8,
+    "da_approach_rate_thr": 0.015,
+    "avoidance_speed_ms": 2.5,
+    "avoidance_duration_s": 2.5,
+    "expected_displacement_m": 6.25,
+    "cooldown_sec": 3.5
+  },
+  "results": {
+    "total_cycles": 97,
+    "total_avoidances": 15,
+    "approach_early_count": 1,
+    "yolo_close": 7,
+    "position_telemetry": {
+      "total": 15,
+      "verdicts": {
+        "STUCK": 7,
+        "NEUTRAL": 2,
+        "EFFECTIVE": 6
+      },
+      "dist_xy_avg": 0.955,
+      "dist_xy_min": 0.131,
+      "dist_xy_max": 5.409,
+      "approaching_triggered": 0
+    },
+    "maneuver_details": [
+      {
+        "direction": "up",
+        "pos_before": {
+          "x": -0.696,
+          "y": 7.715,
+          "z": -37.725,
+          "vx": 0.0,
+          "vy": 0.0,
+          "vz": 0.0,
+          "t": 1777454149.2279668
+        },
+        "pos_after": {
+          "x": -0.566,
+          "y": 7.698,
+          "z": -44.515,
+          "vx": 0.0,
+          "vy": 0.0,
+          "vz": 0.0,
+          "t": 1777454152.7376752
+        },
+        "delta": {
+          "dx": 0.13,
+          "dy": -0.017,
+          "dz": -6.79,
+          "dist_xy": 0.131
+        },
+        "intensity_before": 0.252,
+        "intensity_after": 0.115,
+        "edge_before": 0.008,
+        "approach_rate": 0.0,
+        "approach_r2": 0.0,
+        "was_approaching": false,
+        "t_start": 1777454149.2279668,
+        "verdict": "STUCK",
+        "t_end": 1777454152.7376752,
+        "duration_sec": 3.51
+      },
+      {
+        "direction": "up",
+        "pos_before": {
+          "x": 0.589,
+          "y": 7.056,
+          "z": -43.983,
+          "vx": 0.0,
+          "vy": 0.0,
+          "vz": 0.0,
+          "t": 1777454157.7554595
+        },
+        "pos_after": {
+          "x": 0.742,
+          "y": 6.997,
+          "z": -50.846,
+          "vx": 0.0,
+          "vy": 0.0,
+          "vz": 0.0,
+          "t": 1777454161.2272942
+        },
+        "delta": {
+          "dx": 0.153,
+          "dy": -0.059,
+          "dz": -6.863,
+          "dist_xy": 0.164
+        },
+        "intensity_before": 0.252,
+        "intensity_after": 0.116,
+        "edge_before": 0.007,
+        "approach_rate": 0.0001,
+        "approach_r2": 0.0,
+        "was_approaching": 

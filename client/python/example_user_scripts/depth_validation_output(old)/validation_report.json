@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-04-19T22:23:20.874401",
+  "scene_config": "scene_basic_drone_a.jsonc",
+  "model": "Depth Anything V2 vits",
+  "device": "cuda",
+  "num_frames": 10,
+  "total_time_sec": 7.0239033699035645,
+  "quality_metrics": {
+    "abs_rel": 14.946767425537109,
+    "rmse": 30.143730926513673,
+    "d1": 0.021015830852088958,
+    "d2": 0.04327702405820112,
+    "d3": 0.06794938727066893
+  },
+  "performance_metrics": {
+    "avg_inference_time_ms": 490.8774400129914,
+    "max_inference_time_ms": 1734.3993000686169,
+    "fps": 2.0371683815282573
+  },
+  "obstacle_detection": {
+    "accuracy_percent": 100.0,
+    "threshold_m": 3.0,
+    "total_detections": 10
+  },
+  "targets": {
+    "abs_rel_target": 0.05,
+    "inference_time_target_ms": 100,
+    "obstacle_accuracy_target": 80
+  }
+}

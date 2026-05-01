@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-04-29T13:19:33.268196",
+  "version": "v6",
+  "scene": "scene_basic_drone_a.jsonc",
+  "v6_fixes": [
+    "relative contrast: obstacle=delta>0.08 (not absolute percentile)",
+    "variance guard: uniform scene suppressed",
+    "absolute intensity floor",
+    "height limit (no infinite ascent)",
+    "false_pos_rejected counter"
+  ],
+  "params": {
+    "da_delta_threshold": 0.08,
+    "da_abs_min_intensity": 0.28,
+    "da_min_variance": 0.001,
+    "da_edge_min_for_trigger": 0.08,
+    "max_z_ned": -50.0,
+    "avoidance_speed_ms": 2.5,
+    "avoidance_duration_s": 2.5,
+    "expected_displacement_m": 6.25,
+    "cooldown_sec": 3.5
+  },
+  "results": {
+    "total_cycles": 166,
+    "total_avoidances": 0,
+    "false_pos_rejected": 166,
+    "approach_early": 2,
+    "yolo_close": 0,
+    "position_telemetry": {},
+    "maneuver_details": [],
+    "spearman": {
+      "mean": 0.7421561725053127,
+      "std": 0.22261714826992987,
+      "n": 155
+    },
+    "da_performance": {
+      "avg_ms": 205.2644427708127,
+      "max_ms": 397.75380000355653
+    }
+  }
+}
