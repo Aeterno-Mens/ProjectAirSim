@@ -380,3 +380,4 @@ env/
 *.slxc
 
 venv
+.env
